@@ -43,6 +43,7 @@
     mount('countdown', document.querySelector('.count-slot'));
     mount('events');
     mount('gallery');
+    mount('preWeddingVideo');
     mount('location');
     mount('rsvp');
     mount('blessing');
