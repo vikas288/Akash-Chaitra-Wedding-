@@ -14,7 +14,7 @@
 
           '<p class="prefilm__eyebrow">Our Beautiful Journey</p>' +
 
-          '<h2 class="prefilm__title">Our Pre-Wedding Film</h2>' +
+          '<h2 class="prefilm__title">A Love Story in Motion</h2>' +
 
           '<p class="prefilm__intro">' +
             'A story of two hearts, captured before forever begins.' +
