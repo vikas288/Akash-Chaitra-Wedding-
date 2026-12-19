@@ -24,7 +24,7 @@
 
             '<iframe ' +
               'id="preWeddingYouTube" ' +
-              'src="https://youtube.com/shorts/-XxUsvhe7CM?si=s_fmPNJMYyN_DWbN" ' +
+              'src="https://www.youtube.com/embed/-XxUsvhe7CM?rel=0" ' +
               'title="Akash and Chaitra Pre-Wedding Film" ' +
               'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ' +
               'allowfullscreen>' +
